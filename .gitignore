@@ -155,3 +155,7 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Claude Code の個人用設定、Python のキャッシュ
+.claude/settings.local.json
+__pycache__/
